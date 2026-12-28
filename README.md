@@ -1,4 +1,4 @@
-<img src="assets/banner-navy.svg" width="640" alt="Sabrina Sarbaini, software engineering student at UPM">
+<img src="assets/banner-v2.svg" width="640" alt="Sabrina Sarbaini, software engineering student at UPM">
 
 Final-year Software Engineering student at Universiti Putra Malaysia (UPM). I like taking AI models out of the notebook and into software people can use, from training a detector to serving it through an API and connecting it to an app.
 
@@ -14,7 +14,7 @@ Final-year Software Engineering student at Universiti Putra Malaysia (UPM). I li
 
 ## Final-year project: Scrap2Go
 
-<img src="assets/scrap2go-navy.svg" width="100%" alt="YOLOv8 detects the engine and rims in vehicle photos, FastAPI returns the result, and the Flutter app shows an offer.">
+<img src="assets/scrap2go-v2.svg" width="100%" alt="YOLOv8 detects the engine and rims in vehicle photos, FastAPI returns the result, and the Flutter app shows an offer.">
 
 A team project that manages end-of-life vehicles. My module covers vehicle component detection and instant valuation: a YOLOv8 detector served with FastAPI, and the Flutter photo assessment flow. The repo is private.
 

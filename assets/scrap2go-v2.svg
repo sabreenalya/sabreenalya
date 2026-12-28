@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-label="How my Scrap2Go module works: YOLOv8 detects the engine and rims in vehicle photos, FastAPI returns the result, and the Flutter app shows an offer.">
 <style>
 text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
-.b{fill:none;stroke:#17465f;stroke-width:4}
+.b{fill:none;stroke:#a33600;stroke-width:4}
 .d1,.d2,.d3,.offer{animation:9s ease-out infinite}
 .d1{animation-name:a1}.d2{animation-name:a2}.d3{animation-name:a3}.offer{animation-name:a4}
 .scan{animation:scan 9s linear infinite}
@@ -14,7 +14,7 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 @keyframes scan{0%{transform:translateX(0);opacity:1}24%{transform:translateX(370px);opacity:1}26%,100%{transform:translateX(370px);opacity:0}}
 @keyframes p1{0%,28%{transform:translateX(0);opacity:0}30%{opacity:1}40%{transform:translateX(62px);opacity:1}42%,100%{transform:translateX(62px);opacity:0}}
 @keyframes p2{0%,48%{transform:translateX(0);opacity:0}50%{opacity:1}60%{transform:translateX(62px);opacity:1}62%,100%{transform:translateX(62px);opacity:0}}
-@keyframes api{0%,40%{fill:#142c3b}44%{fill:#17465f}52%,100%{fill:#142c3b}}
+@keyframes api{0%,40%{fill:#142c3b}44%{fill:#a33600}52%,100%{fill:#142c3b}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.scan,.p1,.p2{opacity:0}}
 </style>
 <rect width="900" height="380" rx="18" fill="#a6bcc7"/>
@@ -25,8 +25,8 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <g fill="#142c3b"><circle cx="118" cy="246" r="6"/><circle cx="332" cy="246" r="6"/></g></g>
 <rect class="scan" x="34" y="100" width="4" height="190" fill="#142c3b"/>
 <g class="d1"><rect class="b" x="76" y="204" width="84" height="84"/></g>
-<g class="d2"><rect class="b" x="290" y="204" width="84" height="84"/><text x="225" y="284" font-size="26" font-weight="600" fill="#17465f" text-anchor="middle">rims</text></g>
-<g class="d3"><rect class="b" x="318" y="150" width="94" height="46"/><text x="365" y="138" font-size="26" font-weight="600" fill="#17465f" text-anchor="middle">engine</text></g>
+<g class="d2"><rect class="b" x="290" y="204" width="84" height="84"/><text x="225" y="284" font-size="26" font-weight="600" fill="#a33600" text-anchor="middle">rims</text></g>
+<g class="d3"><rect class="b" x="318" y="150" width="94" height="46"/><text x="365" y="138" font-size="26" font-weight="600" fill="#a33600" text-anchor="middle">engine</text></g>
 <path d="M440 210h62M690 210h62" stroke="#5f7d8c" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round"/>
 <circle class="p1" cx="440" cy="210" r="9" fill="#142c3b"/><circle class="p2" cx="690" cy="210" r="9" fill="#142c3b"/>
 <rect class="api" x="514" y="150" width="164" height="120" rx="12" fill="#142c3b"/>
