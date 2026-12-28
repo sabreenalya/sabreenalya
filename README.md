@@ -1,4 +1,4 @@
-# Hi, I'm Sabrina
+<img src="assets/banner.svg" width="100%" alt="Sabrina, software engineering student at UPM">
 
 Final-year Software Engineering student at Universiti Putra Malaysia (UPM). I like taking AI models out of the notebook and into software people can use, from training a detector to serving it through an API and connecting it to an app.
 
@@ -12,17 +12,51 @@ Final-year Software Engineering student at Universiti Putra Malaysia (UPM). I li
 - **2nd place nationally, Blue Economy category (2026)**, with IkanDoiT
 - **Silver medal** for an AI-based pet management system
 
-## Selected projects
+## Final-year project: Scrap2Go
 
-These are team projects. The last column is the part I worked on.
+<img src="assets/scrap2go.svg" width="100%" alt="YOLOv8 detects the engine and rims in vehicle photos, FastAPI returns the result, and the Flutter app shows an offer.">
 
-| Project | What it does | My part |
-|---|---|---|
-| **Scrap2Go** (private, final-year project) | Manages end-of-life vehicles, from a customer's photos to an instant offer | Vehicle component detection and instant valuation module: a YOLOv8 detector served with FastAPI, and the Flutter photo assessment flow |
-| [**Campus Hazard Detector**](https://github.com/HAIZ4D/campusHazardDetector_app) | Android app that spots 17 campus hazards using four YOLOv8 models together | Trained one of the four models, covering five hazard classes such as damaged flooring and uncovered drains |
-| [**IkanDoiT**](https://github.com/sabreenalya/ikanDoiT_AuraFarmer) | Helps fish farmers track water quality, biomass and feeding. This repo is the web prototype, with sample results for video analysis | Dashboard and feeding pages, including feeding based on the latest biomass |
-| [**EaThentic**](https://github.com/aidilqayyim/EaThentic) | Sorts restaurant reviews into genuine and fake | Express backend that sends reviews to Llama 3 on AWS Bedrock, and its link to the frontend |
-| [**Electricity Billing System**](https://github.com/HAIZ4D/ElectricityBillingSystem-Maintenance) | Software maintenance project on an existing Java and MySQL system | SonarCloud code-quality scans in GitHub Actions, Maven build setup and refactoring |
+A team project that manages end-of-life vehicles. My module covers vehicle component detection and instant valuation: a YOLOv8 detector served with FastAPI, and the Flutter photo assessment flow. The repo is private.
+
+## More team projects
+
+Click a project to see what I worked on.
+
+<details>
+<summary><b>Campus Hazard Detector</b>: Android app that spots 17 campus hazards</summary>
+
+The app combines four YOLOv8 models. I trained one of them, covering five hazard classes: damaged flooring, fallen branches, overflowing trash, uncovered drains and water accumulation.
+
+`YOLOv8` `TensorFlow Lite` `Flutter` · [View repo](https://github.com/HAIZ4D/campusHazardDetector_app)
+
+</details>
+
+<details>
+<summary><b>IkanDoiT</b>: helps fish farmers track water quality, biomass and feeding</summary>
+
+I worked on the dashboard and feeding pages, including feeding based on the latest biomass. This repo is the web prototype, with sample results for video analysis.
+
+`React` `TypeScript` `Supabase` · [View repo](https://github.com/sabreenalya/ikanDoiT_AuraFarmer)
+
+</details>
+
+<details>
+<summary><b>EaThentic</b>: sorts restaurant reviews into genuine and fake</summary>
+
+I built the Express backend that sends reviews to Llama 3 on AWS Bedrock, and linked it to the frontend.
+
+`Express` `AWS Bedrock` `React` · [View repo](https://github.com/aidilqayyim/EaThentic)
+
+</details>
+
+<details>
+<summary><b>Electricity Billing System</b>: maintenance of an existing Java and MySQL system</summary>
+
+I set up SonarCloud code-quality scans in GitHub Actions and the Maven build, and refactored existing code.
+
+`Java` `SonarCloud` `GitHub Actions` · [View repo](https://github.com/HAIZ4D/ElectricityBillingSystem-Maintenance)
+
+</details>
 
 ## Tools I've worked with
 
