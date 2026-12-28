@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-label="How my Scrap2Go module works: YOLOv8 detects the engine and rims in vehicle photos, FastAPI returns the result, and the Flutter app shows an offer.">
 <style>
 text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
-.b{fill:none;stroke:#7a1f3d;stroke-width:4}
+.b{fill:none;stroke:#17465f;stroke-width:4}
 .d1,.d2,.d3,.offer{animation:9s ease-out infinite}
 .d1{animation-name:a1}.d2{animation-name:a2}.d3{animation-name:a3}.offer{animation-name:a4}
 .scan{animation:scan 9s linear infinite}
@@ -14,27 +14,27 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 @keyframes scan{0%{transform:translateX(0);opacity:1}24%{transform:translateX(370px);opacity:1}26%,100%{transform:translateX(370px);opacity:0}}
 @keyframes p1{0%,28%{transform:translateX(0);opacity:0}30%{opacity:1}40%{transform:translateX(62px);opacity:1}42%,100%{transform:translateX(62px);opacity:0}}
 @keyframes p2{0%,48%{transform:translateX(0);opacity:0}50%{opacity:1}60%{transform:translateX(62px);opacity:1}62%,100%{transform:translateX(62px);opacity:0}}
-@keyframes api{0%,40%{fill:#32001b}44%{fill:#7a1f3d}52%,100%{fill:#32001b}}
+@keyframes api{0%,40%{fill:#142c3b}44%{fill:#17465f}52%,100%{fill:#142c3b}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.scan,.p1,.p2{opacity:0}}
 </style>
 <rect width="900" height="380" rx="18" fill="#a6bcc7"/>
 <g><path d="M40 246V200q0-14 16-18l48-8 44-46q8-8 22-8h84q14 0 24 10l36 44 72 12q24 4 24 28v32z" fill="#eef3f5"/>
 <path d="M128 172l34-34q5-5 12-5h28v39zM214 133h36q9 0 15 7l26 32h-77z" fill="#a6bcc7"/>
-<g fill="#32001b"><circle cx="118" cy="246" r="36"/><circle cx="332" cy="246" r="36"/></g>
+<g fill="#142c3b"><circle cx="118" cy="246" r="36"/><circle cx="332" cy="246" r="36"/></g>
 <g fill="#eef3f5"><circle cx="118" cy="246" r="20"/><circle cx="332" cy="246" r="20"/></g>
-<g fill="#32001b"><circle cx="118" cy="246" r="6"/><circle cx="332" cy="246" r="6"/></g></g>
-<rect class="scan" x="34" y="100" width="4" height="190" fill="#32001b"/>
+<g fill="#142c3b"><circle cx="118" cy="246" r="6"/><circle cx="332" cy="246" r="6"/></g></g>
+<rect class="scan" x="34" y="100" width="4" height="190" fill="#142c3b"/>
 <g class="d1"><rect class="b" x="76" y="204" width="84" height="84"/></g>
-<g class="d2"><rect class="b" x="290" y="204" width="84" height="84"/><text x="225" y="284" font-size="26" font-weight="600" fill="#7a1f3d" text-anchor="middle">rims</text></g>
-<g class="d3"><rect class="b" x="318" y="150" width="94" height="46"/><text x="365" y="138" font-size="26" font-weight="600" fill="#7a1f3d" text-anchor="middle">engine</text></g>
+<g class="d2"><rect class="b" x="290" y="204" width="84" height="84"/><text x="225" y="284" font-size="26" font-weight="600" fill="#17465f" text-anchor="middle">rims</text></g>
+<g class="d3"><rect class="b" x="318" y="150" width="94" height="46"/><text x="365" y="138" font-size="26" font-weight="600" fill="#17465f" text-anchor="middle">engine</text></g>
 <path d="M440 210h62M690 210h62" stroke="#5f7d8c" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round"/>
-<circle class="p1" cx="440" cy="210" r="9" fill="#32001b"/><circle class="p2" cx="690" cy="210" r="9" fill="#32001b"/>
-<rect class="api" x="514" y="150" width="164" height="120" rx="12" fill="#32001b"/>
-<path d="M546 184l-16 14 16 14M646 184l16 14-16 14" fill="none" stroke="#fefcef" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="596" y="207" font-size="26" font-weight="700" fill="#fefcef" text-anchor="middle">API</text>
+<circle class="p1" cx="440" cy="210" r="9" fill="#142c3b"/><circle class="p2" cx="690" cy="210" r="9" fill="#142c3b"/>
+<rect class="api" x="514" y="150" width="164" height="120" rx="12" fill="#142c3b"/>
+<path d="M546 184l-16 14 16 14M646 184l16 14-16 14" fill="none" stroke="#f7fafb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596" y="207" font-size="26" font-weight="700" fill="#f7fafb" text-anchor="middle">API</text>
 <text x="596" y="248" font-size="24" fill="#eef3f5" text-anchor="middle">results</text>
-<rect x="762" y="92" width="112" height="208" rx="18" fill="#32001b" stroke="#32001b" stroke-width="4"/>
-<g class="offer"><rect x="774" y="130" width="88" height="132" rx="8" fill="#fefcef"/><path d="M800 168l13 13 24-26" fill="none" stroke="#32001b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="818" y="216" font-size="24" font-weight="700" fill="#32001b" text-anchor="middle">Offer</text><text x="818" y="244" font-size="24" fill="#32001b" text-anchor="middle">ready</text></g>
-<g font-size="28" font-weight="600" fill="#32001b" text-anchor="middle"><text x="225" y="346">YOLOv8 detects</text><text x="596" y="346">FastAPI serves</text><text x="818" y="346">Flutter</text></g>
-<text x="40" y="58" font-size="30" font-weight="700" fill="#32001b">From car photos to an instant offer</text>
+<rect x="762" y="92" width="112" height="208" rx="18" fill="#142c3b" stroke="#142c3b" stroke-width="4"/>
+<g class="offer"><rect x="774" y="130" width="88" height="132" rx="8" fill="#f7fafb"/><path d="M800 168l13 13 24-26" fill="none" stroke="#142c3b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="818" y="216" font-size="24" font-weight="700" fill="#142c3b" text-anchor="middle">Offer</text><text x="818" y="244" font-size="24" fill="#142c3b" text-anchor="middle">ready</text></g>
+<g font-size="28" font-weight="600" fill="#142c3b" text-anchor="middle"><text x="225" y="346">YOLOv8 detects</text><text x="596" y="346">FastAPI serves</text><text x="818" y="346">Flutter</text></g>
+<text x="40" y="58" font-size="30" font-weight="700" fill="#142c3b">From car photos to an instant offer</text>
 </svg>
