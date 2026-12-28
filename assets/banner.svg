@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" role="img" aria-label="Sabrina, software engineering student at UPM">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" role="img" aria-label="Sabrina Sarbaini, software engineering student at UPM">
 <style>
-.box{stroke-dasharray:580;animation:draw 1.8s .4s ease-in-out both}
-@keyframes draw{from{stroke-dashoffset:580}to{stroke-dashoffset:0}}
+.box{stroke-dasharray:1000;animation:draw 1.8s .4s ease-in-out both}
+@keyframes draw{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
 @media (prefers-reduced-motion:reduce){.box{animation:none}}
 </style>
-<rect width="900" height="170" rx="18" fill="#231a2e"/>
+<rect width="900" height="170" rx="18" fill="#32001b"/>
 <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
-<text x="56" y="80" font-size="52" font-weight="700" fill="#fff" textLength="192" lengthAdjust="spacingAndGlyphs">Sabrina</text>
-<text x="40" y="140" font-size="27" fill="#d9cfe6">Software engineering student at UPM</text>
+<text x="56" y="80" font-size="52" font-weight="700" fill="#fefcef" textLength="400" lengthAdjust="spacingAndGlyphs">Sabrina Sarbaini</text>
+<text x="40" y="140" font-size="27" fill="#fefcef">Bachelor's of Software Engineering (Honors)</text>
 </g>
-<rect class="box" x="40" y="28" width="224" height="66" fill="none" stroke="#ff7a59" stroke-width="3"/>
+<rect class="box" x="40" y="28" width="432" height="66" fill="none" stroke="#ff7a59" stroke-width="3"/>
 </svg>
