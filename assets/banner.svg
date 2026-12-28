@@ -4,18 +4,18 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 .box{stroke-dasharray:790;animation:draw 1.8s .3s ease-in-out both}
 .tag{animation:tag .5s 1.9s ease-out both}
 .w{opacity:0;animation:word 9s infinite}.w2{animation-delay:3s}.w3{animation-delay:6s}
-.n{fill:#c79db3;animation:n 3s infinite}.n1{animation-delay:.35s}.n2{animation-delay:.7s}
+.n{fill:#5f7d8c;animation:n 3s infinite}.n1{animation-delay:.35s}.n2{animation-delay:.7s}
 @keyframes draw{from{stroke-dashoffset:790}to{stroke-dashoffset:0}}
 @keyframes tag{from{opacity:0}to{opacity:1}}
 @keyframes word{0%{opacity:0;transform:translateY(8px)}4%,29%{opacity:1;transform:none}33%,100%{opacity:0;transform:translateY(-8px)}}
-@keyframes n{0%,30%,100%{fill:#c79db3}12%{fill:#ff7a59}}
+@keyframes n{0%,30%,100%{fill:#5f7d8c}12%{fill:#7a1f3d}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.w1{opacity:1}}
 </style>
-<rect width="640" height="180" rx="14" fill="#32001b"/>
-<g stroke="#6b3a55" stroke-width="1.5"><path d="M470 62L535 45"/><path d="M470 62L535 79"/><path d="M470 62L535 113"/><path d="M470 62L535 147"/><path d="M470 96L535 45"/><path d="M470 96L535 79"/><path d="M470 96L535 113"/><path d="M470 96L535 147"/><path d="M470 130L535 45"/><path d="M470 130L535 79"/><path d="M470 130L535 113"/><path d="M470 130L535 147"/><path d="M535 45L600 79"/><path d="M535 45L600 113"/><path d="M535 79L600 79"/><path d="M535 79L600 113"/><path d="M535 113L600 79"/><path d="M535 113L600 113"/><path d="M535 147L600 79"/><path d="M535 147L600 113"/></g><g class="n n0"><circle cx="470" cy="62" r="7.5"/><circle cx="470" cy="96" r="7.5"/><circle cx="470" cy="130" r="7.5"/></g><g class="n n1"><circle cx="535" cy="45" r="7.5"/><circle cx="535" cy="79" r="7.5"/><circle cx="535" cy="113" r="7.5"/><circle cx="535" cy="147" r="7.5"/></g><g class="n n2"><circle cx="600" cy="79" r="7.5"/><circle cx="600" cy="113" r="7.5"/></g>
-<g class="tag"><rect x="26.500" y="22" width="339" height="26" fill="#ff7a59"/><text x="38" y="40.500" font-size="15.500" font-weight="600" fill="#32001b" textLength="316" lengthAdjust="spacingAndGlyphs">Bachelor's of Software Engineering (Honors)</text></g>
-<text x="42" y="91" font-size="40" font-weight="700" fill="#fefcef" textLength="308" lengthAdjust="spacingAndGlyphs">Sabrina Sarbaini</text>
-<rect class="box" x="28" y="48" width="336" height="58" fill="none" stroke="#ff7a59" stroke-width="3"/>
-<text x="28" y="146" font-size="21" fill="#fefcef" textLength="124" lengthAdjust="spacingAndGlyphs">Interested in</text>
-<g font-size="21" font-weight="700" fill="#ff9d84"><text class="w w1" x="160" y="146">AI and computer vision</text><text class="w w2" x="160" y="146">data</text><text class="w w3" x="160" y="146">software testing</text></g>
+<rect width="640" height="180" rx="14" fill="#a6bcc7"/>
+<g stroke="#7f98a5" stroke-width="1.5"><path d="M470 62L535 45"/><path d="M470 62L535 79"/><path d="M470 62L535 113"/><path d="M470 62L535 147"/><path d="M470 96L535 45"/><path d="M470 96L535 79"/><path d="M470 96L535 113"/><path d="M470 96L535 147"/><path d="M470 130L535 45"/><path d="M470 130L535 79"/><path d="M470 130L535 113"/><path d="M470 130L535 147"/><path d="M535 45L600 79"/><path d="M535 45L600 113"/><path d="M535 79L600 79"/><path d="M535 79L600 113"/><path d="M535 113L600 79"/><path d="M535 113L600 113"/><path d="M535 147L600 79"/><path d="M535 147L600 113"/></g><g class="n n0"><circle cx="470" cy="62" r="7.5"/><circle cx="470" cy="96" r="7.5"/><circle cx="470" cy="130" r="7.5"/></g><g class="n n1"><circle cx="535" cy="45" r="7.5"/><circle cx="535" cy="79" r="7.5"/><circle cx="535" cy="113" r="7.5"/><circle cx="535" cy="147" r="7.5"/></g><g class="n n2"><circle cx="600" cy="79" r="7.5"/><circle cx="600" cy="113" r="7.5"/></g>
+<g class="tag"><rect x="26.500" y="22" width="339" height="26" fill="#7a1f3d"/><text x="38" y="40.500" font-size="15.500" font-weight="600" fill="#fefcef" textLength="316" lengthAdjust="spacingAndGlyphs">Bachelor's of Software Engineering (Honors)</text></g>
+<text x="42" y="91" font-size="40" font-weight="700" fill="#32001b" textLength="308" lengthAdjust="spacingAndGlyphs">Sabrina Sarbaini</text>
+<rect class="box" x="28" y="48" width="336" height="58" fill="none" stroke="#7a1f3d" stroke-width="3"/>
+<text x="28" y="146" font-size="21" fill="#32001b" textLength="124" lengthAdjust="spacingAndGlyphs">Interested in</text>
+<g font-size="21" font-weight="700" fill="#7a1f3d"><text class="w w1" x="160" y="146">AI and computer vision</text><text class="w w2" x="160" y="146">data</text><text class="w w3" x="160" y="146">software testing</text></g>
 </svg>
