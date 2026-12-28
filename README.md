@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Sabrina, software engineering student at UPM">
+<img src="assets/banner.svg" width="100%" alt="Sabrina Sarbaini, software engineering student at UPM">
 
 Final-year Software Engineering student at Universiti Putra Malaysia (UPM). I like taking AI models out of the notebook and into software people can use, from training a detector to serving it through an API and connecting it to an app.
 
