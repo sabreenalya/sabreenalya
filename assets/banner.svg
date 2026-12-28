@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" role="img" aria-label="Sabrina, software engineering student at UPM">
-<rect width="900" height="150" rx="18" fill="#231a2e"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" role="img" aria-label="Sabrina Sarbaini, software engineering student at UPM">
+<rect width="900" height="150" rx="18" fill="#450011"/>
 <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
-<text x="40" y="78" font-size="52" font-weight="700" fill="#fff">Sabrina</text>
-<text x="40" y="118" font-size="27" fill="#d9cfe6">Software engineering student at UPM</text>
+<text x="40" y="78" font-size="52" font-weight="700" fill="#fefcef">Sabrina Sarbaini</text>
+<text x="40" y="118" font-size="27" fill="#fefcef">Bachelor's of Software Engineering (Honors)</text>
 </g>
 </svg>
